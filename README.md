@@ -84,10 +84,10 @@ Released tools are always available **free on GitHub**. Where a FAB version exis
 
 |  | Tool | What it fixes | Access |
 | :-: | :-- | :-- | :-- |
-| <img src="./assets/tools/hue.png" width="28"> | **[Hue](https://github.com/mippi-the-dork/Hue)** | Blueprint node styling | **GitHub Free** · FAB coming soon |
-| <img src="./assets/tools/prune.png" width="28"> | **[Prune](https://github.com/mippi-the-dork/Prune)** | Details panel presets and organization | **GitHub Free** · FAB coming soon |
+| <img src="./assets/tools/hue.png" width="28"> | **[Hue](https://github.com/mippi-the-dork/Hue)** | Blueprint node styling | [GitHub Free](https://github.com/mippi-the-dork/Hue) · FAB coming soon |
+| <img src="./assets/tools/prune.png" width="28"> | **[Prune](https://github.com/mippi-the-dork/Prune)** | Details panel presets and organization | [GitHub Free](https://github.com/mippi-the-dork/Prune) · FAB coming soon |
 | <img src="./assets/tools/latch.png" width="28"> | **[Latch](https://github.com/mippi-the-dork/Latch)** | Outliner hierarchy locking | [GitHub Free](https://github.com/mippi-the-dork/Latch) · [FAB $0.99](https://www.fab.com/listings/280bc637-782a-45a3-a949-9423e745bf34) |
-| <img src="./assets/tools/digit.png" width="28"> | **[Digit](https://github.com/mippi-the-dork/Digit)** | Digit-aware numeric scrubbing | **GitHub Free** · FAB coming soon |
+| <img src="./assets/tools/digit.png" width="28"> | **[Digit](https://github.com/mippi-the-dork/Digit)** | Digit-aware numeric scrubbing | [GitHub Free](https://github.com/mippi-the-dork/Digit) · FAB coming soon |
 | <img src="./assets/tools/lux.png" width="28"> | **[Lux](https://github.com/mippi-the-dork/Lux)** | Viewport headlamp | [GitHub Free](https://github.com/mippi-the-dork/Lux) · [FAB $0.99](https://www.fab.com/listings/1e650e52-7265-44db-a8a5-65b8343df176) |
 | <img src="./assets/tools/focus.png" width="28"> | **[Focus](https://github.com/mippi-the-dork/Focus)** | Outliner visibility, solo, and lock | [GitHub Free](https://github.com/mippi-the-dork/Focus) · [FAB $0.99](https://www.fab.com/listings/d60d5b75-0adc-41fb-b177-dc90dcd5948d) |
 | <img src="./assets/tools/surface.png" width="28"> | **[Surface](https://github.com/mippi-the-dork/Surface)** | Details panel workflow | [GitHub Free](https://github.com/mippi-the-dork/Surface) · [FAB $0.99](https://www.fab.com/listings/227598e2-fe87-460a-a572-3791ce9bfb08) |
