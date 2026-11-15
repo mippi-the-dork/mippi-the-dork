@@ -112,6 +112,7 @@ Released tools are always available **free on GitHub**. Where a FAB version exis
 | **[Central](https://github.com/mippi-the-dork/Central)** | Mean, Median, Mode & Weighted Mean BP Nodes | Public · WIP |
 | **[Prism](https://github.com/mippi-the-dork/Prism)** | Extensible library for Unreal's TextureGraph | Public · WIP |
 | **[Aid](https://github.com/mippi-the-dork/Aid)** | Actor relationship visualization | Public · WIP |
+| **[Glint](https://github.com/mippi-the-dork/Glint)** | Modern custom lens flares | Public · WIP |
 | **Sniff** | PCG wire data inspection | Private · WIP |
 | **Static** | Granular Actor Instance Parameter locking | Private · WIP |
 | **Rescue** | Fuzzy and semantic Blueprint node search | Private · WIP |
